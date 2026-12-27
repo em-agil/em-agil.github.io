@@ -4,7 +4,7 @@
 // -> General -> Your apps -> web-portal -> SDK setup and configuration
 // =========================================================================
 const firebaseConfig = {
-    apiKey: "PASTE_YOUR_WEB_API_KEY_HERE",
+    apiKey: "AIzaSyAGVBFPt3i0xzboZjdSGroM5YESxYEGcaI",
     authDomain: "akij-glass-portal.firebaseapp.com",
     databaseURL: "https://akij-glass-portal-default-rtdb.asia-southeast1.firebasedatabase.app",
     projectId: "akij-glass-portal",
